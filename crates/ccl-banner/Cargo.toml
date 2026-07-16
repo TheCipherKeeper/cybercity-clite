@@ -1,0 +1,8 @@
+[package]
+name = "ccl-banner"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+
+[dependencies]
+ccl-core = { path = "../ccl-core" }

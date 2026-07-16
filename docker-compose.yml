@@ -1,0 +1,11 @@
+services:
+  clite:
+    build: { context: . }
+    env_file: .env
+    command: ["config/example.toml"]
+    ports:
+      - "8080:8080"
+      - "8443:8443"
+    read_only: true
+    security_opt:
+      - no-new-privileges:true

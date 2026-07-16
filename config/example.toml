@@ -1,0 +1,25 @@
+# clite — пример конфигурации lite-цели.
+# Копируют в config/local.toml и правят; либо переопределяют через env (CLITE_*).
+# Дескриптор [descriptor] — срез runtime-entry из engine.json (контракт cybercity-data).
+
+target_id = "bank-web"
+bind_ip   = "127.0.0.1"
+
+[descriptor]
+id            = "bank-web"
+org_id        = "bank"
+name          = "Bank Web"
+host          = "bank-web.corp.example"
+kind          = "web"
+exposure      = "public"
+auth          = "local"
+ports         = ["tcp/8080", "tcp/8443"]
+
+[descriptor.software]
+vendor  = "nginx"
+product = "nginx"
+version = "1.25.3"
+
+[descriptor.honeypot]
+kind        = "http"
+fingerprint = "realistic"
